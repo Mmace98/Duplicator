@@ -1,0 +1,16 @@
+schema_version = "1.0.0"
+
+id = "duplicator"
+version = "1.2.0"
+name = "Duplicator"
+tagline = "Copy a scene with shared object data and independent animation"
+maintainer = "Mmace98"
+type = "add-on"
+tags = ["Scene", "Animation", "Object"]
+
+blender_version_min = "5.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "*.zip", "/.git/"]
